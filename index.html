@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is my buddy doing?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-home">
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="shape shape-1"></span>
+    <span class="shape shape-2"></span>
+    <span class="shape shape-3"></span>
+    <span class="shape shape-4"></span>
+    <span class="shape shape-5"></span>
+  </div>
+
+  <main class="container">
+    <section class="card card-enter">
+      <div class="card-sparkle" aria-hidden="true">✨</div>
+      <h1 class="title">What is my buddy doing? <span class="emoji">💭</span></h1>
+      <p class="subtitle">Be honest… pick one!</p>
+
+      <div class="choices">
+        <a href="success.html" class="btn btn-yes" id="yes-btn">
+          <span class="btn-label">Thinking about me</span>
+          <span class="btn-heart">💕</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <button
+    type="button"
+    class="btn btn-nothing"
+    id="nothing-btn"
+    aria-label="Nothing — good luck catching me!"
+    tabindex="-1"
+  >
+    <span class="btn-label">Somthing Else</span>
+    <span class="btn-ghost">👻</span>
+  </button>
+
+  <p class="hint" id="hint" aria-live="polite">The "Nothing" button is feeling shy today…</p>
+
+  <script src="js/dodge.js"></script>
+</body>
+</html>
